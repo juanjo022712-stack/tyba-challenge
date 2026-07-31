@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Cobertura / test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Artefactos del pipeline
+data/output/
+*.duckdb
+insights.md
+
+# Documentos internos del reto y scripts de exploración (no son entregable)
+*.pdf
+data/*.docx
+explore.py

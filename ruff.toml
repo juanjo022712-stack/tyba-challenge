@@ -1,0 +1,8 @@
+line-length = 100
+
+[lint]
+select = ["E4", "E7", "E9", "F", "W"]
+
+[lint.per-file-ignores]
+# Los tests insertan src/ en sys.path antes de importar los módulos bajo prueba.
+"tests/*" = ["E402"]
